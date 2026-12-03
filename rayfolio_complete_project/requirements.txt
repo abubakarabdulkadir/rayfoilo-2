@@ -1,0 +1,6 @@
+# RAYFOLIO Python Server Requirements
+# Flask enables zero-config Vercel Python deployment via app.py (`app = Flask(__name__)`).
+# Running `python server.py` locally requires zero external packages.
+
+Flask>=3.0.0
+python-dotenv>=1.0.0

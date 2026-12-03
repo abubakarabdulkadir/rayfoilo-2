@@ -1,0 +1,84 @@
+/**
+ * Rayfolio Brand Identity & Design System
+ * "Your Money. Your Plan."
+ * 
+ * Official Color Palette & CSS Variables
+ */
+
+:root {
+  /* ================= Brand Colors ================= */
+  /* Deep Green (Trust) */
+  --ray-deep-green-900: #041814;
+  --ray-deep-green-800: #072B24; /* Primary Brand Deep Green */
+  --ray-deep-green-700: #0E3B32;
+  --ray-deep-green-600: #175145;
+  --ray-deep-green-500: #22695B;
+
+  /* Mint Green (Growth) */
+  --ray-mint-DEFAULT:   #00E599; /* Primary Accent / Growth */
+  --ray-mint-light:     #33EBAE;
+  --ray-mint-dark:      #00B87A;
+  --ray-mint-surface:   #E6FAF2;
+  --ray-mint-muted:     #F0FDF8;
+
+  /* Teal (Stability) */
+  --ray-teal-DEFAULT:   #00A3A6; /* Secondary Accent / Stability */
+  --ray-teal-light:     #26B7BA;
+  --ray-teal-dark:      #007F82;
+  --ray-teal-surface:   #E6F6F6;
+
+  /* ================= App Surfaces & Text ================= */
+  --ray-bg-app:         #F4FBF7; /* Soft Breathable Mint White */
+  --ray-surface-card:   #FFFFFF;
+  --ray-surface-subtle: #EBF5F0;
+  --ray-border-subtle:  #D5EFE3;
+  --ray-border-divider: #E0ECE6;
+
+  --ray-text-primary:   #072B24;
+  --ray-text-secondary: #486861;
+  --ray-text-muted:     #7A9B93;
+  --ray-text-inverse:   #FFFFFF;
+
+  /* ================= Gradients ================= */
+  --ray-gradient-brand: linear-gradient(135deg, #00E599 0%, #00A3A6 100%);
+  --ray-gradient-dark:  linear-gradient(180deg, #072B24 0%, #041814 100%);
+  --ray-gradient-glow:  radial-gradient(circle at 50% 0%, rgba(0, 229, 153, 0.2) 0%, transparent 70%);
+
+  /* ================= Shadows ================= */
+  --ray-shadow-glow:    0 0 25px rgba(0, 229, 153, 0.25);
+  --ray-shadow-pill:    0 4px 14px rgba(0, 229, 153, 0.35);
+  --ray-shadow-card:    0 2px 10px rgba(7, 43, 36, 0.04);
+}
+
+/* Dark Mode Tokens */
+.dark {
+  --ray-bg-app:         #041814;
+  --ray-surface-card:   #072B24;
+  --ray-surface-subtle: #0E3B32;
+  --ray-border-subtle:  #175145;
+  --ray-border-divider: #124036;
+
+  --ray-text-primary:   #F4FBF7;
+  --ray-text-secondary: #A3CCC1;
+  --ray-text-muted:     #6C948B;
+  --ray-text-inverse:   #072B24;
+}
+
+/* Utility Classes */
+.gradient-rayfolio {
+  background: var(--ray-gradient-brand);
+}
+
+.gradient-rayfolio-text {
+  background: var(--ray-gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-rayfolio-dark {
+  background: var(--ray-gradient-dark);
+}
+
+.glow-mint {
+  box-shadow: var(--ray-shadow-glow);
+}
